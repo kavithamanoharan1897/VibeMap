@@ -31,7 +31,7 @@ VibeMap is a high-performance daily activity tracker built with **Spring Boot** 
    ```
 2. Run the Spring Boot application:
    ```bash
-   ./mvnw spring-boot:run
+   mvn -f backend/pom.xml spring-boot:run
    ```
 
 ### Running the Frontend (Optional)
